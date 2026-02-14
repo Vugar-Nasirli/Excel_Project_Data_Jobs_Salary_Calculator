@@ -13,6 +13,8 @@ The dataset provides a foundation in analyzing data using this powerful tool. Th
 ### Dashboard File
 My final dashboard is in [Excel_Data_Jobs_Salary_Calculator.xlsx](/Excel_Data_Jobs_Salary_Calculator.xlsx).
 
+My Data Jobs Dataset is in [data_jobs_all.xlsx](/data_jobs_all.xlsx)
+
 ### Excel Skills Used
 
 The following Excel skills were utilized for analysis:
